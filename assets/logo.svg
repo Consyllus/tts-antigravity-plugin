@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Gemini 3.8 Flash TTS">
+  <defs>
+    <linearGradient id="bgGrad" x1="14" y1="14" x2="114" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="52%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="28" y1="36" x2="100" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DDD6FE"/>
+    </linearGradient>
+    <linearGradient id="sparkGrad" x1="84" y1="24" x2="104" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <!-- ~10% outer margin (13px around 102x102 squircle) with crisp border for both light & dark themes -->
+  <rect x="13" y="13" width="102" height="102" rx="24" fill="url(#bgGrad)" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="2"/>
+  <!-- Stylized audio waveform bars -->
+  <g fill="url(#waveGrad)">
+    <rect x="30" y="57" width="8" height="22" rx="4"/>
+    <rect x="44" y="43" width="8" height="50" rx="4"/>
+    <rect x="58" y="33" width="8" height="70" rx="4"/>
+    <rect x="72" y="47" width="8" height="42" rx="4"/>
+    <rect x="86" y="55" width="8" height="26" rx="4"/>
+  </g>
+  <!-- Gemini 4-point sparkle accent -->
+  <path d="M93 24 C93.8 31.2 95.8 33.2 103 34 C95.8 34.8 93.8 36.8 93 44 C92.2 36.8 90.2 34.8 83 34 C90.2 33.2 92.2 31.2 93 24 Z" fill="url(#sparkGrad)"/>
+</svg>

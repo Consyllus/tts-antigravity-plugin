@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "tts": {
+      "command": "python",
+      "args": ["-u", "-B", "${PLUGIN_ROOT}/server/mcp_server.py"],
+      "env": {
+        "GEMINI_API_KEY": "${GEMINI_API_KEY}",
+        "GEMINI_TTS_PLUGIN_ROOT": "${PLUGIN_ROOT}",
+        "GEMINI_TTS_PLUGIN_DATA": "${PLUGIN_DATA}",
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "variables": [
+        {
+          "name": "GEMINI_API_KEY",
+          "title": "Gemini API Key",
+          "description": "Google AI Studio API key used exclusively for Gemini 3.8 Flash TTS (/v1beta/interactions and /v1beta/voices)."
+        }
+      ]
+    }
+  }
+}

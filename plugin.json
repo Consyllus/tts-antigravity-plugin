@@ -1,0 +1,18 @@
+{
+  "name": "tts-studio",
+  "displayName": "TTS Studio",
+  "version": "1.0.0",
+  "description": "Synthesize expressive single- and multi-speaker speech audio and design or remix custom voices using Gemini 3.8 Flash TTS.",
+  "author": {
+    "name": "FalsenJing",
+    "url": "https://consyllus.com"
+  },
+  "homepage": "https://consyllus.com",
+  "repository": "https://github.com/Consyllus/tts-antigravity-plugin",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Narrate a short welcome intro in Mandarin with warm pacing and save it to my workspace",
+    "Create a 2-speaker podcast dialogue with natural backchannels and inline vocal tags",
+    "Design a custom warm storyteller voice and preview it in Mandarin"
+  ]
+}

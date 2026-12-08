@@ -1,0 +1,20 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Runtime data & local generated audio
+.data/
+*.wav
+*.pcm
+*.mp3
+
+# Node / frontend build artifacts & logs
+node_modules/
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
